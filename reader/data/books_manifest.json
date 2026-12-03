@@ -82,28 +82,116 @@
       "desc": "Полная цветная графическая адаптация романа «Зеленый Свет». 22 страницы, векторный русский леттеринг студии БЛЭ.",
       "pages_count": 22,
       "pages": [
-        "assets/comics/zelyony-svet/pages/page_01.webp",
-        "assets/comics/zelyony-svet/pages/page_02.webp",
-        "assets/comics/zelyony-svet/pages/page_03.webp",
-        "assets/comics/zelyony-svet/pages/page_04.webp",
-        "assets/comics/zelyony-svet/pages/page_05.webp",
-        "assets/comics/zelyony-svet/pages/page_06.webp",
-        "assets/comics/zelyony-svet/pages/page_07.webp",
-        "assets/comics/zelyony-svet/pages/page_08.webp",
-        "assets/comics/zelyony-svet/pages/page_09.webp",
-        "assets/comics/zelyony-svet/pages/page_10.webp",
-        "assets/comics/zelyony-svet/pages/page_11.webp",
-        "assets/comics/zelyony-svet/pages/page_12.webp",
-        "assets/comics/zelyony-svet/pages/page_13.webp",
-        "assets/comics/zelyony-svet/pages/page_14.webp",
-        "assets/comics/zelyony-svet/pages/page_15.webp",
-        "assets/comics/zelyony-svet/pages/page_16.webp",
-        "assets/comics/zelyony-svet/pages/page_17.webp",
-        "assets/comics/zelyony-svet/pages/page_18.webp",
-        "assets/comics/zelyony-svet/pages/page_19.webp",
-        "assets/comics/zelyony-svet/pages/page_20.webp",
-        "assets/comics/zelyony-svet/pages/page_21.webp",
-        "assets/comics/zelyony-svet/pages/page_22.webp"
+        {
+          "page_number": 1,
+          "image": "assets/comics/zelyony-svet/pages/page_01.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_01.webp"
+        },
+        {
+          "page_number": 2,
+          "image": "assets/comics/zelyony-svet/pages/page_02.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_02.webp"
+        },
+        {
+          "page_number": 3,
+          "image": "assets/comics/zelyony-svet/pages/page_03.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_03.webp"
+        },
+        {
+          "page_number": 4,
+          "image": "assets/comics/zelyony-svet/pages/page_04.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_04.webp"
+        },
+        {
+          "page_number": 5,
+          "image": "assets/comics/zelyony-svet/pages/page_05.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_05.webp"
+        },
+        {
+          "page_number": 6,
+          "image": "assets/comics/zelyony-svet/pages/page_06.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_06.webp"
+        },
+        {
+          "page_number": 7,
+          "image": "assets/comics/zelyony-svet/pages/page_07.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_07.webp"
+        },
+        {
+          "page_number": 8,
+          "image": "assets/comics/zelyony-svet/pages/page_08.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_08.webp"
+        },
+        {
+          "page_number": 9,
+          "image": "assets/comics/zelyony-svet/pages/page_09.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_09.webp"
+        },
+        {
+          "page_number": 10,
+          "image": "assets/comics/zelyony-svet/pages/page_10.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_10.webp"
+        },
+        {
+          "page_number": 11,
+          "image": "assets/comics/zelyony-svet/pages/page_11.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_11.webp"
+        },
+        {
+          "page_number": 12,
+          "image": "assets/comics/zelyony-svet/pages/page_12.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_12.webp"
+        },
+        {
+          "page_number": 13,
+          "image": "assets/comics/zelyony-svet/pages/page_13.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_13.webp"
+        },
+        {
+          "page_number": 14,
+          "image": "assets/comics/zelyony-svet/pages/page_14.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_14.webp"
+        },
+        {
+          "page_number": 15,
+          "image": "assets/comics/zelyony-svet/pages/page_15.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_15.webp"
+        },
+        {
+          "page_number": 16,
+          "image": "assets/comics/zelyony-svet/pages/page_16.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_16.webp"
+        },
+        {
+          "page_number": 17,
+          "image": "assets/comics/zelyony-svet/pages/page_17.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_17.webp"
+        },
+        {
+          "page_number": 18,
+          "image": "assets/comics/zelyony-svet/pages/page_18.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_18.webp"
+        },
+        {
+          "page_number": 19,
+          "image": "assets/comics/zelyony-svet/pages/page_19.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_19.webp"
+        },
+        {
+          "page_number": 20,
+          "image": "assets/comics/zelyony-svet/pages/page_20.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_20.webp"
+        },
+        {
+          "page_number": 21,
+          "image": "assets/comics/zelyony-svet/pages/page_21.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_21.webp"
+        },
+        {
+          "page_number": 22,
+          "image": "assets/comics/zelyony-svet/pages/page_22.webp",
+          "thumb": "assets/comics/zelyony-svet/pages/thumb_22.webp"
+        }
       ],
       "thumbs": [
         "assets/comics/zelyony-svet/pages/thumb_01.webp",
